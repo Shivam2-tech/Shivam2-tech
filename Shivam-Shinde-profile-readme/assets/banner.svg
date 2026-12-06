@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="260" viewBox="0 0 340 260" role="img" aria-label="ASCII art of the name SHIV">
+  <defs>
+    <clipPath id="clip"><rect x="0.5" y="0.5" width="339" height="259" rx="14"/></clipPath>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#39d353" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#39d353" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#39d353" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="339" height="259" rx="14" fill="#0d1117" stroke="#30363d"/>
+  <text x="24" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b949e">$ cat shiv.txt</text>
+  <text x="18.8" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#39d353" xml:space="preserve"></text>
+  <text x="18.8" y="61" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#39d353" xml:space="preserve"></text>
+  <text x="18.8" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#39d353" xml:space="preserve"></text>
+  <text x="18.8" y="83" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#39d353" xml:space="preserve">     -*%@@@@%%.   #%%=    -%%%.  =%%#  #%%=      %%%-</text>
+  <text x="18.8" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#39d353" xml:space="preserve">    -@@%-::-=*.   %@@+    -@@@.  +@@@  -@@@:    #@@#</text>
+  <text x="18.8" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#39d353" xml:space="preserve">    -@@@=-:.      %@@#----+@@@.  +@@%   +@@%   =@@%</text>
+  <text x="18.8" y="116" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#39d353" xml:space="preserve">     -#%@@@@@#-   %@@@@@@@@@@@.  +@@%    #@@* :@@@:</text>
+  <text x="18.8" y="127" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#39d353" xml:space="preserve">         .:+@@@.  %@@+    -@@@.  +@@%    .@@@-#@@=</text>
+  <text x="18.8" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#39d353" xml:space="preserve">    -%*=-:-*@@%   @@@+    -@@@.  +@@@     -@@@@@#</text>
+  <text x="18.8" y="149" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#39d353" xml:space="preserve">    .*%%@@@%#+    *##=    :###.  -###      +####</text>
+  <text x="18.8" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#39d353" xml:space="preserve"></text>
+  <text x="18.8" y="171" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#39d353" xml:space="preserve"></text>
+  <text x="18.8" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#39d353" xml:space="preserve"></text>
+  <text x="170.0" y="236" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#39d353">@Shivam-Shinde</text>
+  <g clip-path="url(#clip)">
+    <rect x="0" y="-24" width="340" height="24" fill="url(#scan)">
+      <animate attributeName="y" values="-24;260" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
