@@ -4,7 +4,7 @@
 
 ## Shivam Shinde, student developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=39D353&center=true&vCenter=true&width=700&lines=Student+developer;MERN+stack+builder;Learning+data+structures+and+algorithms;Looking+for+my+first+internship" alt="Typing animation: student developer, MERN stack builder, learning DSA, looking for a first internship">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=39D353&center=true&vCenter=true&width=700&lines=Student+developer;MERN+stack+builder;Learning+data+structures+and+algorithms;Looking+for+my+first+internship" alt="Typing animation: student developer, MERN stack builder, learning DSA">
 
 </div>
 
