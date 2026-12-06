@@ -4,7 +4,7 @@
 
 ## Shivam Shinde, student developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=39D353&center=true&vCenter=true&width=700&lines=Student+developer;MERN+stack+builder;Learning+data+structures+and+algorithms;Looking+for+my+first+internship" alt="Typing animation: student developer, MERN stack builder, learning DSA, looking for a first internship">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=39D353&center=true&vCenter=true&width=700&lines=Student+developer;MERN+stack+builder;Learning+data+structures+and+algorithms;Looking+for+my+first+internship" alt="Typing animation: student developer, MERN stack builder, learning DSA">
 
 </div>
 
@@ -19,7 +19,7 @@
 <table>
   <tr>
     <td valign="top"><img src="assets/banner.svg" alt="ASCII art of the name SHIV" width="340"></td>
-    <td valign="top"><img src="assets/neofetch.svg" alt="About me: student developer working with React, Node.js, Express and MongoDB, learning DSA, looking for a first internship" width="460"></td>
+    <td valign="top"><img src="assets/neofetch.svg" alt="About me: student developer working with React, Node.js, Express and MongoDB, learning DSA" width="460"></td>
   </tr>
 </table>
 
