@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="260" viewBox="0 0 460 260" role="img" aria-label="neofetch: about Shivam Shinde">
+  <rect x="0.5" y="0.5" width="459" height="259" rx="14" fill="#0d1117" stroke="#30363d"/>
+  <text x="24" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b949e">$ neofetch</text>
+  <text x="24" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="700" fill="#39d353">shivam@github</text>
+  <line x1="24" y1="78" x2="436" y2="78" stroke="#30363d"/>
+    <text x="24" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve"><tspan fill="#39d353">&gt; Role: </tspan><tspan fill="#c9d1d9">Student developer</tspan></text>
+  <text x="24" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve"><tspan fill="#39d353">&gt; Stack: </tspan><tspan fill="#c9d1d9">React / Node.js / Express / MongoDB</tspan></text>
+  <text x="24" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve"><tspan fill="#39d353">&gt; Languages: </tspan><tspan fill="#c9d1d9">JavaScript / Java / C++</tspan></text>
+  <text x="24" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve"><tspan fill="#39d353">&gt; Learning: </tspan><tspan fill="#c9d1d9">Data structures and algorithms</tspan></text>
+  <text x="24" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve"><tspan fill="#39d353">&gt; Looking for: </tspan><tspan fill="#c9d1d9">First internship in AI + full-stack</tspan></text>
+  <text x="24" y="234" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" xml:space="preserve"><tspan fill="#39d353">&gt; Live: </tspan><tspan fill="#c9d1d9">Pokémon search app</tspan></text>
+</svg>
