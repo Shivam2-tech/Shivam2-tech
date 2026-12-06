@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="96" viewBox="0 0 800 96" role="img" aria-label="linkedin-clone">
-  <rect x="0.5" y="0.5" width="799" height="95" rx="12" fill="#0d1117" stroke="#30363d"/>
-  <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#39d353">linkedin-clone</text>
-  <text x="776" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b949e">full-stack</text>
-  <text x="24" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#c9d1d9">My take on LinkedIn, built to practise the MERN stack</text>
-  <text x="24" y="77" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#c9d1d9">from the database to the screen.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="128" viewBox="0 0 410 128" role="img" aria-label="linkedin-clone: My take on LinkedIn, built to practise the MERN stack from database to screen.">
+  <rect x="0.5" y="0.5" width="409" height="127" rx="14" fill="#0a0f24" stroke="#263057"/>
+  <rect x="0.5" y="0.5" width="6" height="127" rx="3" fill="#4de1ff"/>
+  <text x="22" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#4de1ff">linkedin-clone</text>
+  <circle cx="298" cy="31" r="4" fill="#28c840"/>
+  <text x="308" y="35" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#7c86b2">built</text>
+  <text x="22" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#e6eaff">My take on LinkedIn, built to practise</text><text x="22" y="91" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#e6eaff">the MERN stack from database to screen.</text>
 </svg>
