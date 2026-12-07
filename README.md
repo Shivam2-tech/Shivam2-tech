@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/shivam-shinde-a3320338a"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-4DE1FF?style=for-the-badge&labelColor=0a0f24" alt="Connect with me on LinkedIn"></a>
   <a href="https://pokemonapp2.vercel.app"><img src="https://img.shields.io/badge/POK%C3%89MON_APP-LIVE-9B8CFF?style=for-the-badge&labelColor=0a0f24" alt="Open the live Pokémon search app"></a>
-  <a href="Shivam-Shinde-Resume.pdf"><img src="https://img.shields.io/badge/RESUME-DOWNLOAD-4DE1FF?style=for-the-badge&labelColor=0a0f24" alt="Download my resume"></a>
+  <a href="Shivam-ShindeResume.pdf"><img src="https://img.shields.io/badge/RESUME-DOWNLOAD-4DE1FF?style=for-the-badge&labelColor=0a0f24" alt="Download my resume"></a>
 </p>
 
 <p align="center">
