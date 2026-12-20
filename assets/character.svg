@@ -4,7 +4,7 @@
 <rect width="860" height="38" fill="#0e1430"/><line x1="0" y1="38" x2="860" y2="38" stroke="#263057"/>
 <rect x="28" y="14" width="10" height="10" fill="#ffc857"/>
 <text x="46" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#e6eaff">SAVE SLOT 1</text>
-<text x="832" y="24" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7c86b2">last synced 2026-12-19</text>
+<text x="832" y="24" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7c86b2">last synced 2026-12-20</text>
 </g>
 <ellipse cx="119" cy="266" rx="62" ry="7" fill="#000" opacity="0.35"/>
 <rect x="45" y="258" width="148" height="8" rx="4" fill="#3f4bb8"/>
@@ -26,11 +26,11 @@
 <text x="454" y="223" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e6eaff">TypeScript</text>
 <text x="250" y="245" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" fill="#ffc857">DEF</text>
 <rect x="292" y="234" width="150" height="12" rx="6" fill="#1b2347"/>
-<rect x="292" y="234" width="0" height="12" fill="#f1e05a" rx="6"><animate attributeName="width" from="0" to="117.7" begin="1.05s" dur="1.00s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></rect>
+<rect x="292" y="234" width="0" height="12" fill="#f1e05a" rx="6"><animate attributeName="width" from="0" to="140.5" begin="1.05s" dur="1.00s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></rect>
 <text x="454" y="245" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e6eaff">JavaScript</text>
 <text x="250" y="267" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" fill="#ffc857">AGI</text>
 <rect x="292" y="256" width="150" height="12" rx="6" fill="#1b2347"/>
-<rect x="292" y="256" width="0" height="12" fill="#663399" rx="6"><animate attributeName="width" from="0" to="48.4" begin="1.20s" dur="1.00s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></rect>
+<rect x="292" y="256" width="0" height="12" fill="#663399" rx="6"><animate attributeName="width" from="0" to="50.9" begin="1.20s" dur="1.00s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.8 0.2 1"/></rect>
 <text x="454" y="267" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e6eaff">CSS</text>
 <text x="250" y="289" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" fill="#ffc857">INT</text>
 <rect x="292" y="278" width="150" height="12" rx="6" fill="#1b2347"/>
@@ -44,6 +44,7 @@
 <text x="610" y="212" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#e6eaff">&gt; Build DevConnect</text>
 <text x="610" y="246" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#7c86b2">NEXT QUEST</text>
 <text x="610" y="268" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#e6eaff">&gt; First internship</text>
+<text x="610" y="300" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" fill="#ffc857">COMBO x2 days</text>
 <rect x="28" y="326" width="192" height="42" rx="10" fill="#101736" stroke="#ffc857" stroke-width="1.5"/>
 <polygon points="52,337 54.7,344.3 62.5,344.6 56.4,349.4 58.5,356.9 52,352.6 45.5,356.9 47.6,349.4 41.5,344.6 49.3,344.3" fill="#ffc857"/>
 <text x="72" y="344" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#e6eaff">Hello, world</text>
